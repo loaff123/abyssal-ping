@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+.local/
+.planning/
+qa/m1/screens/
+qa/m2/screens/
+qa/astra_*
+qa/brief_*
+*.tsbuildinfo
+*.log

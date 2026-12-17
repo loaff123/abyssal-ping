@@ -1,0 +1,4 @@
+storeDir: .local/store
+cacheDir: .local/cache
+allowBuilds:
+  esbuild: true

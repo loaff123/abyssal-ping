@@ -1,0 +1,22 @@
+{
+  "name": "abyssal-ping",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "packageManager": "pnpm@12.10.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "node qa/m2/smoke.mjs",
+    "test:audio": "node qa/m2/audio.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.57.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "vitest": "4.0.18"
+  }
+}
