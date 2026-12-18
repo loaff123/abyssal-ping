@@ -72,7 +72,7 @@ pnpm.cmd test:browser
 
 The launcher check verifies static files and shuts down automatically. Both Chrome tests use temporary profiles. Set `CHROME_PATH` if Chrome is installed elsewhere. The audio test renders offline with Web Audio. The browser test serves `dist/` and completes the campaign with keyboard and mouse input.
 
-[QA screenshots](qa/m2/screens/) cover menus (01–09), controls (10–19), lighting and wildlife (21–24), upgrades (30), resolution, failure and endless play (34–36), the boss and core extraction (40–43), and campaign progression and records (50–56).
+[Browse seven game screenshots](docs/screenshots/). Running the [browser test](qa/m2/smoke.mjs) generates a larger set in `qa/m2/screens/`. These local captures cover menus (01–09), controls (10–19), lighting and wildlife (21–24), upgrades (30), resolution, failure and endless play (34–36), the boss and core extraction (40–43), and campaign progression and records (50–56).
 
 The console object `window.__ABYSSAL_DEBUG__` provides `getState()`, `getAudioStatus()`, `loadDepth(1..5)`, `startEndless()`, `setLanguage('zh'|'en')`, `openUpgradeBay()`, `setBossPhase(1|2|3|'finisher')`, `triggerVictory()` and `triggerGameOver()`. State snapshots are independent of the live simulation. Forcing the upgrade bay, a boss phase or a result disables record updates for that dive.
 
@@ -137,6 +137,6 @@ pnpm.cmd test:browser
 
 `--check` 只检查启动器和静态资源，完成后自动关服。两项 Chrome 测试使用隔离的临时配置。Chrome 位于非默认位置时可预设环境变量 `CHROME_PATH`。音频测试用原生 Web Audio 离线渲染，浏览器测试从 `dist/` 启动并用键鼠走完整战役。
 
-**截图索引**　见 [qa/m2/screens/](qa/m2/screens/)。01–09 为双语菜单，10–19 为操控，21–24 为深域明暗和生态，30 为十项改装，34–36 为分辨率、失败及无尽，40–43 为巨兽和扯核，50–56 为连续战役、升级与战绩。
+**截图索引**　仓库收录了 [7 张游戏截图](docs/screenshots/)。运行[浏览器测试](qa/m2/smoke.mjs)后，更多截图会保存在本地 `qa/m2/screens/`。其中 01–09 为双语菜单，10–19 为操控，21–24 为深域明暗和生态，30 为十项改装，34–36 为分辨率、失败及无尽，40–43 为巨兽和扯核，50–56 为连续战役、升级与战绩。
 
 **QA 接口**　控制台对象 `window.__ABYSSAL_DEBUG__` 提供 `getState()`、`getAudioStatus()`、`loadDepth(1..5)`、`startEndless()`、`setLanguage('zh'|'en')`、`openUpgradeBay()`、`setBossPhase(1|2|3|'finisher')`、`triggerVictory()`、`triggerGameOver()`。状态快照与实际世界隔离。强制开舱、切换巨兽阶段或触发结算后，该趟潜航不再更新纪录。
