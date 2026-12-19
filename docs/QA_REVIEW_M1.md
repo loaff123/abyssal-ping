@@ -1,7 +1,6 @@
-# Director QA Gate 1 审查报告 —— Milestone 1
+# QA Gate 1 审查报告 —— Milestone 1
 
-- **审查人**: 创意总监 / 制作人（Gemini 4 Neon）
-- **被审查版本**: Milestone 1 交付（Astra 会话 `01a284a2-e7ca-7c63-b06b-7b25d7778271`）
+- **被审查版本**: Milestone 1 交付
 - **独立复核结果**:
   - 父目录隔离检查（`NewGame2` `git status -s`）：**PASS**（仅新增 `abyssal-ping/`，父目录 0 改动）
   - `pnpm.cmd typecheck`：**PASS**（0 错误）
@@ -9,13 +8,13 @@
   - `pnpm.cmd build`：**PASS**（生产包 116.93 kB JS + 12.28 kB CSS）
   - `pnpm.cmd test:audio`：**PASS**（27 种离散 SFX、60/140/220ms 立体声回波、3 采样率峰值 ≤ 0.90、猎杀声部平滑升降）
   - `pnpm.cmd test:browser`：**PASS**（生产版 Chrome 0 控制台/页面/网络错误，纯键鼠 11.68s 通关 Depth 1，6 项改装全部逐一验证）
-  - 人工肉眼审查实机截图（12 张核心截图：`01-title-zh`, `02-title-en`, `04-depths`, `05-audio`, `10-launch`, `11-focused-ping`, `13-over-ping`, `14-afterglow`, `15-decoy`, `16-dash`, `17-anchor`, `18-tether`, `19-slam`, `22-gate`, `23-upgrade`, `25-complete-zh`, `29-loss`）
+  - 核对实机截图（12 张核心截图：`01-title-zh`, `02-title-en`, `04-depths`, `05-audio`, `10-launch`, `11-focused-ping`, `13-over-ping`, `14-afterglow`, `15-decoy`, `16-dash`, `17-anchor`, `18-tether`, `19-slam`, `22-gate`, `23-upgrade`, `25-complete-zh`, `29-loss`）
 
 ## 总体评价：有条件通过（CONDITIONAL PASS -> 携带 3 项必改工单进入 Milestone 2）
 
 M1 的美术质感、声呐等高线渲染、潜航器建模细节、中英双语仪表 UI 与 D Dorian 三声部配乐均远超原型水准，达到了精品独立游戏底座标准。
 
-但在进入全 5 深域扩张前，总监实机核验发现 **3 项必须立即修复的设计与体验问题**，须在 Milestone 2 首批任务中优先整改并通过 Gate 2 复核：
+但在进入全 5 深域扩张前，实机核验发现 **3 项必须立即修复的设计与体验问题**，须在 Milestone 2 首批任务中优先整改并通过 Gate 2 复核：
 
 ### 必改工单（Gate 1 Mandatory Carry-In Tickets）
 

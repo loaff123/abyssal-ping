@@ -6,7 +6,7 @@
 
 A sonar pulse lights up the reef. It also tells the creatures in the dark where to find you. Coast past them in silence, lure them into a thermal vent, or hook a mine with your harpoon and sling it into their path.
 
-Explore five handcrafted depths with distinct ecosystems, choose from ten upgrades and face the Crowned Leviathan in a three-phase battle. This deep-sea action game uses TypeScript, HTML5 Canvas and Web Audio. You can switch between English and Simplified Chinese during play.
+Explore five depths, each with a fixed map and a distinct ecosystem. Choose from ten upgrades and face the Crowned Leviathan in a three-phase battle. This deep-sea action game uses TypeScript, HTML5 Canvas and Web Audio. You can switch between English and Simplified Chinese during play.
 
 ![ABYSSAL PING](docs/screenshots/01-title.png)
 

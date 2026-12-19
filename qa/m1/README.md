@@ -39,4 +39,4 @@ pnpm.cmd test:browser
 | `triggerGameOver()` | 检查船体失压、重试及返回标题。 |
 | `setLanguage('zh')`、`setLanguage('en')` | 立即切换语言，保留当前游戏状态。 |
 
-本轮仅包含 Depth 1 与六种改装。正式 Director QA Gate 1 留给制作人。
+本轮仅包含 Depth 1 与六种改装。QA Gate 1 另行验收。
